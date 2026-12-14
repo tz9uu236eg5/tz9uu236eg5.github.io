@@ -1,0 +1,1017 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九九靖品五区_城市生活精选消费指南_本地好物与品质生活社区</title>
+<meta name="description" content="九九靖品五区是城市生活精选消费指南品牌，汇集本地好物、品质生活服务、社区活动与用户点评，帮助你在五区范围内轻松找到值得信赖的消费选择。">
+<meta name="keywords" content="九九靖品五区,城市生活精选,本地好物,品质生活,消费指南,社区活动">
+<meta property="og:title" content="九九靖品五区_城市生活精选消费指南">
+<meta property="og:description" content="九九靖品五区聚焦本地好物与品质生活服务，提供消费指南、社区活动与真实点评。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#14473b;
+  --brand-light:#e6f4ef;
+  --accent:#d9793f;
+  --accent-light:#fdf0e7;
+  --ink:#1c2b28;
+  --ink-soft:#4b5f5a;
+  --line:#d8e5e0;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,71,59,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font-family:inherit;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;}
+.skip:focus{left:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;
+  padding:.75rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+  flex-wrap:wrap;
+}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"九";width:2rem;height:2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#2f9b7d);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+}
+.logo span{font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.14em;display:block;line-height:1.2;margin-top:2px;}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+.main-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.header-cta{
+  background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.55rem 1.05rem;font-size:.9rem;cursor:pointer;transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:var(--brand-deep);transform:translateY(-1px);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf5f1 0%,#f6faf8 55%,#fdf3ea 100%);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:clamp(2.4rem,6vw,4.6rem) 1.1rem clamp(2rem,5vw,3.4rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.hero-badge{
+  display:inline-block;background:var(--brand-light);color:var(--brand-deep);
+  padding:.3rem .85rem;border-radius:99px;font-size:.8rem;letter-spacing:.06em;
+  border:1px solid var(--line);margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.28;margin:0 0 1rem;
+  color:var(--brand-deep);letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{color:var(--ink-soft);margin:0 0 1.6rem;font-size:clamp(.95rem,1.4vw,1.05rem);}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:all .22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.22);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem .9rem;
+  text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.5rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.78rem;color:var(--ink-soft);}
+.hero-figure{
+  position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;
+  background:linear-gradient(transparent,rgba(20,71,59,.85));color:#fff;font-size:.85rem;
+}
+
+/* sections */
+section{scroll-margin-top:86px;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:clamp(2.2rem,5vw,3.6rem) 1.1rem;}
+.sec-head{max-width:760px;margin-bottom:1.8rem;}
+.sec-kicker{
+  font-size:.8rem;letter-spacing:.18em;color:var(--accent);font-weight:700;
+  text-transform:uppercase;margin:0 0 .4rem;
+}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.8vw,2rem);margin:0 0 .55rem;color:var(--brand-deep);line-height:1.35;
+}
+.sec-head p{margin:0;color:var(--ink-soft);}
+
+/* about */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center;}
+.about-grid img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%;}
+.about-grid p{color:var(--ink-soft);}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem;}
+.about-list li{position:relative;padding-left:1.6rem;color:var(--ink-soft);font-size:.94rem;}
+.about-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;
+  border-radius:50%;background:var(--brand);opacity:.75;
+}
+
+/* filter cards */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:99px;font-size:.86rem;cursor:pointer;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfded5;}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#eef6f3;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.92);
+  color:var(--brand-deep);font-size:.72rem;padding:.2rem .6rem;border-radius:99px;
+  border:1px solid var(--line);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin:0 0 .45rem;font-size:1.02rem;color:var(--brand-deep);}
+.card-body p{margin:0 0 .85rem;color:var(--ink-soft);font-size:.9rem;flex:1;}
+.card-meta{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-soft);}
+.card-meta .dot{width:4px;height:4px;border-radius:50%;background:#a9c2ba;}
+.icon-btn{
+  margin-left:auto;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:99px;padding:.25rem .6rem;font-size:.78rem;
+  cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:.25rem;
+}
+.icon-btn:hover{background:var(--brand);color:#fff;}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.icon-btn.is-on{background:var(--accent);color:#fff;border-color:var(--accent);}
+
+/* articles */
+.articles{background:#fff;border-top:1px solid var(--line);}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.3rem;}
+.search-row input{
+  flex:1;min-width:200px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.search-hint{font-size:.84rem;color:var(--ink-soft);min-height:1.3em;}
+.article-list{display:grid;gap:1rem;}
+.article{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;transition:border-color .2s,box-shadow .2s;
+}
+.article:hover{border-color:#bfded5;box-shadow:var(--shadow);}
+.article h3{margin:0 0 .4rem;font-size:1.06rem;color:var(--brand-deep);}
+.article p{margin:0 0 .7rem;color:var(--ink-soft);font-size:.92rem;}
+.article-foot{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-soft);}
+.article-foot .tags{display:flex;gap:.35rem;flex-wrap:wrap;}
+.tag{background:#fff;border:1px solid var(--line);border-radius:6px;padding:.1rem .5rem;font-size:.74rem;}
+.empty{display:none;text-align:center;color:var(--ink-soft);padding:2rem 1rem;background:var(--bg);border-radius:var(--radius);border:1px dashed var(--line);}
+.empty.show{display:block;}
+
+/* guide timeline */
+.guide{background:linear-gradient(180deg,#fff 0%,var(--bg) 100%);border-top:1px solid var(--line);}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  position:relative;transition:border-color .2s,transform .2s;
+}
+.step:hover{border-color:#bfded5;transform:translateY(-4px);}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:inline-grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:10px;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:700;font-size:.85rem;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.89rem;color:var(--ink-soft);}
+
+/* quotes */
+.voices{background:var(--brand-deep);color:#eaf5f1;}
+.voices .sec-kicker{color:#f0b98b;}
+.voices .sec-head h2{color:#fff;}
+.voices .sec-head p{color:#b9d5cd;}
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;}
+.quote{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1.2rem;transition:background .25s,transform .25s;
+}
+.quote:hover{background:rgba(255,255,255,.12);transform:translateY(-4px);}
+.quote p{margin:0 0 .9rem;font-size:.94rem;color:#e8f3ef;}
+.quote footer{font-size:.8rem;color:#a9c9c0;}
+.quote .stars{color:#f3b981;font-size:.85rem;letter-spacing:.1em;margin-bottom:.5rem;}
+
+/* faq */
+.faq{background:#fff;border-top:1px solid var(--line);}
+.faq-list{display:grid;gap:.7rem;max-width:860px;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  font-size:.96rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .chev{transition:transform .25s;color:var(--accent);font-size:.9rem;}
+.faq-item.open .faq-q .chev{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.9rem;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#1f6f5c,#2f9b7d 60%,#3fae8c);
+  color:#fff;text-align:center;
+}
+.cta-band .wrap{padding:clamp(2.2rem,5vw,3.4rem) 1.1rem;}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.9rem);color:#fff;}
+.cta-band p{margin:0 auto 1.4rem;max-width:640px;color:#dff0ea;}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5);}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.26);}
+
+/* footer */
+.site-footer{background:#12332b;color:#b7d1ca;padding:2.4rem 1.1rem 1.4rem;font-size:.88rem;}
+.footer-inner{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h2{font-size:.95rem;color:#fff;margin:0 0 .7rem;letter-spacing:.04em;}
+.site-footer p{margin:0 0 .8rem;line-height:1.8;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#b7d1ca;}
+.site-footer a:hover{color:#fff;}
+.copyright{
+  max-width:var(--maxw);margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.8rem;color:#8fb3aa;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* modal / toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,51,43,.5);display:none;place-items:center;
+  z-index:300;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);position:relative;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.1rem;}
+.modal p{margin:0 0 1rem;color:var(--ink-soft);font-size:.92rem;}
+.modal label{display:block;font-size:.85rem;color:var(--ink-soft);margin-bottom:.75rem;}
+.modal input,.modal textarea{
+  width:100%;margin-top:.3rem;padding:.55rem .75rem;border:1px solid var(--line);
+  border-radius:9px;font-size:.9rem;font-family:inherit;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.modal-close{
+  position:absolute;right:.9rem;top:.7rem;background:none;border:none;font-size:1.1rem;
+  color:var(--ink-soft);cursor:pointer;padding:.2rem .4rem;border-radius:8px;
+}
+.modal-close:hover{background:var(--brand-light);color:var(--brand-deep);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:11px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:400;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .about-grid{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .header-inner{justify-content:space-between;}
+  .main-nav{
+    width:100%;display:none;padding-top:.5rem;border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{padding:.6rem .7rem;}
+  .header-cta{order:2;}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem;}
+  .stat{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:.7rem .9rem;}
+  .stat b{font-size:1.05rem;}
+  .footer-inner{grid-template-columns:1fr;}
+  .filters{gap:.4rem;}
+  .filter-btn{padding:.4rem .8rem;font-size:.82rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <div>九九靖品五区<span>品质生活 · 本地精选</span></div>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于五区</a></li>
+        <li><a href="#picks">精选好店</a></li>
+        <li><a href="#journal">生活志</a></li>
+        <li><a href="#guide">消费指南</a></li>
+        <li><a href="#voices">街坊声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="joinBtn">加入五区圈</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="home" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-badge">城市生活精选消费指南</span>
+        <h1 id="heroTitle">九九靖品五区：<em>把好物与好生活</em>，安放在家门口</h1>
+        <p class="hero-lead">
+          九九靖品五区是一个立足城市第五片区的品质生活社区品牌。我们走访街巷小店、筛选值得信赖的生活服务、
+          记录真实消费体验，让每一次出门都更有把握。从清晨的一杯手冲，到周末的亲子手作，
+          五区里的好选择，都应该被好好讲清楚。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精选好店</a>
+          <a class="btn btn-ghost" href="#guide">查看消费指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>186</b><span>入驻本地商家</span></div>
+          <div class="stat"><b>3,200+</b><span>真实消费点评</span></div>
+          <div class="stat"><b>52</b><span>年度社区活动</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?auto=format&fit=crop&w=900&q=70"
+             alt="九九靖品五区街区清晨，居民沿街逛集市选购本地好物" loading="lazy" width="900" height="675">
+        <figcaption>五区清晨的街市：果蔬摊、面包房与咖啡小店构成一天的开始。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <p class="sec-kicker">About the Brand</p>
+          <h2 id="aboutTitle">九九靖品五区，是一个怎样的社区品牌</h2>
+          <p>
+            九九靖品五区并非单纯的商铺名录，而是围绕“住得近、买得对、生活有意思”搭建的本地生活服务平台。
+            我们相信，一座城市的质感来自它最日常的细节：菜场的豆花是不是现磨的、修鞋铺有没有继续营业、
+            社区书屋的借阅本上还留着多少人的字迹。
+          </p>
+          <p>
+            因此，九九靖品五区的编辑团队常年穿行在五区的街巷，记录商户的开门时间、季节菜单、服务价格与顾客反馈，
+            再用清晰、克制、不夸张的语言整理成一份可供参考的消费指南。入驻商家需接受实地走访与用户评价双重检验，
+            评价不佳者，我们会在季度复盘中予以调整。
+          </p>
+          <ul class="about-list">
+            <li>社区化选品：优先考虑步行十五分钟可达的本地商户</li>
+            <li>真实点评机制：拒绝刷单，保留可追溯的消费记录</li>
+            <li>内容可持续更新：按月更新门店状态与季节推荐</li>
+            <li>鼓励邻里互动：每周策划手作、市集与读书会活动</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=70"
+               alt="九九靖品五区社区街角的咖啡店，顾客在露天座位交谈" loading="lazy" width="900" height="618">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PICKS -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Curated Picks</p>
+        <h2 id="picksTitle">五区精选好店：按生活场景来挑</h2>
+        <p>选店不只看评分，还要看它是否贴合你此刻的需要。下面的每一家都经过实地探访，可按类别筛选，找到舒服的那一家。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按类别筛选门店">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="food" aria-pressed="false">餐食饮品</button>
+        <button class="filter-btn" data-filter="life" aria-pressed="false">生活服务</button>
+        <button class="filter-btn" data-filter="culture" aria-pressed="false">文化空间</button>
+        <button class="filter-btn" data-filter="kids" aria-pressed="false">亲子体验</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="food">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70"
+                 alt="九九靖品五区推荐的手冲咖啡店，木质吧台上摆放手冲器具与咖啡杯" loading="lazy" width="700" height="438">
+            <span class="card-tag">餐食饮品</span>
+          </div>
+          <div class="card-body">
+            <h3>豆单每周更换的手冲小馆</h3>
+            <p>藏在五区菜市场后巷，老板每周从云南与埃塞俄比亚更新豆单，自带杯减三元。适合早晨买完菜顺路坐一会儿。</p>
+            <div class="card-meta">
+              <span>步行 8 分钟</span><span class="dot"></span><span>人均 28 元</span>
+              <button class="icon-btn like-btn" data-id="p1" aria-pressed="false">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=700&q=70"
+                 alt="九九靖品五区生活服务店铺内，技师正在修理皮具与鞋履" loading="lazy" width="700" height="438">
+            <span class="card-tag">生活服务</span>
+          </div>
+          <div class="card-body">
+            <h3>老手艺皮具与鞋履修复铺</h3>
+            <p>开了二十余年的修补铺，换底、上色、修拉链都能做。价格贴在墙上，修前会先拍照记录损伤情况，取件可预约。</p>
+            <div class="card-meta">
+              <span>步行 12 分钟</span><span class="dot"></span><span>均价 45 元</span>
+              <button class="icon-btn like-btn" data-id="p2" aria-pressed="false">♥ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="culture">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70"
+                 alt="九九靖品五区社区书屋内部，书架排列整齐，读者在阅读桌前看书" loading="lazy" width="700" height="438">
+            <span class="card-tag">文化空间</span>
+          </div>
+          <div class="card-body">
+            <h3>可借可读的社区共享书屋</h3>
+            <p>凭五区居民卡免费借阅，每周四晚有共读小组。屋子不大，但灯光柔和，适合下班后安静待上一小时。</p>
+            <div class="card-meta">
+              <span>步行 6 分钟</span><span class="dot"></span><span>免费借阅</span>
+              <button class="icon-btn like-btn" data-id="p3" aria-pressed="false">♥ <span>174</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kids">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70"
+                 alt="九九靖品五区亲子手作教室，孩子在家长陪伴下制作陶艺作品" loading="lazy" width="700" height="438">
+            <span class="card-tag">亲子体验</span>
+          </div>
+          <div class="card-body">
+            <h3>周末不赶场的亲子手作教室</h3>
+            <p>陶艺、植物拓印与木作三类课程，每场限八组家庭。老师会先讲材料来源，再让孩子动手，结束后作品可免费寄存一次。</p>
+            <div class="card-meta">
+              <span>步行 15 分钟</span><span class="dot"></span><span>198 元起</span>
+              <button class="icon-btn like-btn" data-id="p4" aria-pressed="false">♥ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70"
+                 alt="九九靖品五区家常菜小馆的餐桌，摆着刚出锅的时令菜肴" loading="lazy" width="700" height="438">
+            <span class="card-tag">餐食饮品</span>
+          </div>
+          <div class="card-body">
+            <h3>只做当季菜的街角家常小馆</h3>
+            <p>菜单写在黑板上，随食材更新。老板娘说，不新鲜的菜宁可当天不卖。午市份量足，很受附近上班族欢迎。</p>
+            <div class="card-meta">
+              <span>步行 9 分钟</span><span class="dot"></span><span>人均 42 元</span>
+              <button class="icon-btn like-btn" data-id="p5" aria-pressed="false">♥ <span>211</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70"
+                 alt="九九靖品五区日用品选物店，货架上陈列着环保清洁与家居用品" loading="lazy" width="700" height="438">
+            <span class="card-tag">生活服务</span>
+          </div>
+          <div class="card-body">
+            <h3>可散装补购的日用选物店</h3>
+            <p>洗护、清洁与厨房用品支持自带容器按克补购，包装极简。店员会说明成分与适用场景，不催单、不推销。</p>
+            <div class="card-meta">
+              <span>步行 11 分钟</span><span class="dot"></span><span>按克计价</span>
+              <button class="icon-btn like-btn" data-id="p6" aria-pressed="false">♥ <span>87</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="articles" id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Local Journal</p>
+        <h2 id="journalTitle">五区生活志：关于消费与日常的观察</h2>
+        <p>我们把这些年在五区走出来的经验写成文字，帮你在出门之前，就把事情想清楚。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="searchInput" class="skip">搜索生活志文章</label>
+        <input id="searchInput" type="search" placeholder="搜索文章标题或标签，例如：市集、书、咖啡">
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-tags="市集 早餐 街巷">
+          <h3>五区早市半小时：一份不踩坑的早餐采购路线</h3>
+          <p>早上七点前后是五区早市最舒服的时段。豆花摊现磨现点、馒头铺第二炉刚出锅、蔬果摊的青菜还带着露水。这篇路线把摊位顺序、排队时间与现金支付情况都写清楚，照着走一趟，二十分钟就能买齐一天的食材。</p>
+          <div class="article-foot">
+            <span class="tags"><span class="tag">市集</span><span class="tag">早餐</span><span class="tag">街巷</span></span>
+            <button class="icon-btn fav-btn" data-id="a1" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-url="#journal">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="咖啡 雨天 阅读">
+          <h3>雨天适合待着的四家小店</h3>
+          <p>下雨天不适合奔波，适合找一家有窗、有热饮、不赶人的店。我们按“座位是否靠窗”“是否提供插座”“店主是否介意久坐”三个维度，整理出四家适合雨天慢待的小店，并附上了它们的休店日，避免白跑一趟。</p>
+          <div class="article-foot">
+            <span class="tags"><span class="tag">咖啡</span><span class="tag">雨天</span><span class="tag">阅读</span></span>
+            <button class="icon-btn fav-btn" data-id="a2" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-url="#journal">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="书 社区 活动">
+          <h3>社区书屋的借阅本里，藏着五区人的阅读口味</h3>
+          <p>翻看共享书屋的借阅记录，会发现一个有意思的现象：本地历史与食谱类书籍的借出率常年居高。我们顺着这条线索，梳理了五区居民近一年的阅读偏好，也采访了几位常来书屋的读者，聊聊他们为什么愿意在街角读书。</p>
+          <div class="article-foot">
+            <span class="tags"><span class="tag">书</span><span class="tag">社区</span><span class="tag">活动</span></span>
+            <button class="icon-btn fav-btn" data-id="a3" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-url="#journal">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="维修 生活服务 避坑">
+          <h3>家电维修怎么问价：四句关键提问减少扯皮</h3>
+          <p>家电出问题时，多数人最怕的是报价不透明。这篇把维修沟通拆成四个问题：是否先检测后报价、配件是否原厂、旧件能否归还、保修期多久。带着这四个问题去问，沟通效率会明显提高，也更容易判断一家维修店是否靠谱。</p>
+          <div class="article-foot">
+            <span class="tags"><span class="tag">维修</span><span class="tag">生活服务</span><span class="tag">避坑</span></span>
+            <button class="icon-btn fav-btn" data-id="a4" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-url="#journal">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="亲子 周末 手作">
+          <h3>带孩子逛五区：三个不累人的周末方案</h3>
+          <p>周末带娃出门，最怕行程太满。我们按半日游的强度设计了三个方案：一场手作加一顿简餐、一次城中公园散步加图书馆、一趟早市采购加回家做饭。每个方案都标注了步行距离与休息点位置，方便家长提前预判体力消耗。</p>
+          <div class="article-foot">
+            <span class="tags"><span class="tag">亲子</span><span class="tag">周末</span><span class="tag">手作</span></span>
+            <button class="icon-btn fav-btn" data-id="a5" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-url="#journal">复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="消费 指南 价格">
+          <h3>同一条街，为什么价格差这么多</h3>
+          <p>五区的同一条街上，差不多的餐食可能相差十元。这不全是成本差异，更多与店铺租金、客流时段和顾客结构有关。我们对比了几类常见消费品的价格区间，并给出判断“贵得值不值”的三个角度，帮你把花出去的钱看明白。</p>
+          <div class="article-foot">
+            <span class="tags"><span class="tag">消费</span><span class="tag">指南</span><span class="tag">价格</span></span>
+            <button class="icon-btn fav-btn" data-id="a6" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-url="#journal">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的文章，换个关键词试试，比如“咖啡”“亲子”或“维修”。</div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="guide" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">How It Works</p>
+        <h2 id="guideTitle">五区消费指南的四个步骤</h2>
+        <p>我们如何把一个好店、一项服务，整理成你信得过的信息。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>实地走访</h3>
+          <p>编辑以普通顾客身份到店，记录营业时间、价格标注与卫生状况，不提前告知商户走访时间。</p>
+        </div>
+        <div class="step">
+          <h3>信息核对</h3>
+          <p>将走访记录与商户公示信息、居民口述相互印证，对存疑之处进行二次确认后再录入。</p>
+        </div>
+        <div class="step">
+          <h3>真实点评</h3>
+          <p>开放居民点评入口，每条评价需附消费场景说明，重复账号与异常评价会被人工复核。</p>
+        </div>
+        <div class="step">
+          <h3>月度复盘</h3>
+          <p>按月复查门店状态，已歇业、变更经营者或价格调整的会及时更新，避免信息过期误导。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section class="voices" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Voices of the Block</p>
+        <h2 id="voicesTitle">街坊声音：来自五区居民的真实反馈</h2>
+        <p>他们在这里买菜、修鞋、遛娃、看书，也在这里给出最朴素的判断。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“以前找修家电的店全靠问邻居，现在看五区的指南就能知道哪家先检测再报价，心里踏实多了。”</p>
+          <footer>— 陈女士，五区东片居民</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“周末带小孩去手作教室，老师讲材料来源那一段特别好，孩子回家还会主动说陶土是从哪里来的。”</p>
+          <footer>— 林先生，五区西片居民</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <p>“社区书屋离我家不到十分钟，借书不花钱。希望以后能增加一点晚间开放时段。”</p>
+          <footer>— 周同学，附近中学学生</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“散装补购的店开起来之后，家里塑料瓶少了一大半，店员也不推销，问什么答什么。”</p>
+          <footer>— 吴阿姨，五区南片居民</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">FAQ</p>
+        <h2 id="faqTitle">关于九九靖品五区，你可能想知道的事</h2>
+        <p>点击问题展开答案。若仍有疑问，可通过页面底部的方式与我们联系。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">九九靖品五区覆盖哪些地方？<span class="chev" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>目前主要覆盖城市第五片区及其周边步行十五分钟可达的范围，包括东片、西片、南片与北片四条主要生活街区。商户入选以“居民日常可达”为前提，因此暂不纳入需要长距离通勤的场所。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">商户想入驻五区指南，需要什么条件？<span class="chev" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>需具备正常经营资质、明确的价格公示，并接受编辑的实地走访与居民评价。我们会优先考虑与社区生活关联度高的店铺，比如餐食、生活服务、文化空间与亲子体验类。入驻后仍按季度复盘，评价持续不佳的会被调整或下架。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的评分和点评是真实的吗？<span class="chev" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>点评来源于实际消费记录与居民投稿，账号需绑定手机号，同一商户短期内的高频评价会进入人工复核。我们不会接受商户付费修改评价，但会保留商户对具体问题的公开回应位置，让信息双方都能被看见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五区指南多久更新一次？<span class="chev" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>精选好店部分按月更新门店状态，生活志文章按周发布，消费指南的步骤说明在每季度复盘后修订一次。若你发现有商户已歇业或信息过期，欢迎通过页面的反馈入口告知我们。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿自己的五区生活记录吗？<span class="chev" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>可以。我们长期征集关于五区街巷、店铺与日常片段的短文和照片，内容真实、有具体细节的稿件会被优先选用。投稿请使用页面中的投稿入口，留下标题与大致内容，编辑会在三个工作日内回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <h2 id="ctaTitle">把这页加入你的收藏夹，下次出门前翻一翻</h2>
+      <p>关注九九靖品五区，第一时间获取五区门店更新、季节推荐与社区活动信息。</p>
+      <a class="btn btn-ghost" href="#picks">回到精选好店</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h2>九九靖品五区</h2>
+      <p>立足城市第五片区的品质生活社区品牌与本地消费指南，专注记录街巷好物、生活服务与社区日常，让每一次消费选择都有据可依。</p>
+      <p>开放时间：每日 09:00 — 21:00（线下服务站）</p>
+    </div>
+    <div>
+      <h2>快速导航</h2>
+      <ul>
+        <li><a href="#about">关于五区</a></li>
+        <li><a href="#picks">精选好店</a></li>
+        <li><a href="#journal">生活志</a></li>
+        <li><a href="#guide">消费指南</a></li>
+        <li><a href="#voices">街坊声音</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>参与方式</h2>
+      <ul>
+        <li><a href="#faq">商户入驻说明</a></li>
+        <li><a href="#guide">信息更新机制</a></li>
+        <li><button class="filter-btn" id="footerSubmit" style="border:0;padding:0;background:none;color:#b7d1ca;font-size:.88rem;cursor:pointer;">投稿与反馈</button></li>
+        <li><a href="#home">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">
+    <span>© 2026 九九靖品五区 · 品质生活社区</span>
+    <span>本页内容为本地生活信息整理，仅供参考</span>
+  </p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">加入五区圈</h3>
+    <p id="modalDesc">留下你的联系方式，我们会推送五区门店更新与每月社区活动信息。</p>
+    <form id="joinForm">
+      <label>称呼
+        <input type="text" name="name" placeholder="例如：王女士" required>
+      </label>
+      <label>手机号
+        <input type="tel" name="phone" placeholder="用于接收活动通知" required>
+      </label>
+      <label>想了解什么
+        <textarea name="note" rows="3" placeholder="例如：周末亲子手作、附近维修铺"></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary">提交</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* card filter */
+  var filterBtns = document.querySelectorAll('.filter-btn[data-filter]');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all') || card.getAttribute('data-cat') === f;
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(on){
+        span.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('is-on');
+      }else{
+        span.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('is-on');
+      }
+    });
+  });
+
+  /* favorites */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* article search */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var articles = document.querySelectorAll('#articleList .article');
+  var emptyState = document.getElementById('emptyState');
+
+  function runSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(a){
+      var text = (a.textContent + ' ' + a.getAttribute('data-tags')).toLowerCase();
+      var match = q === '' || text.indexOf(q) !== -1;
+      a.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    if(q === ''){
+      searchHint.textContent = '共 ' + articles.length + ' 篇生活志文章，可按标题或标签筛选。';
+    }else if(visible > 0){
+      searchHint.textContent = '找到 ' + visible + ' 篇与“' + searchInput.value.trim() + '”相关的文章。';
+    }else{
+      searchHint.textContent = '没有匹配“' + searchInput.value.trim() + '”的文章。';
+    }
+    emptyState.classList.toggle('show', visible === 0 && q !== '');
+  }
+  searchInput.addEventListener('input', runSearch);
+  runSearch();
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* modal */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var lastFocus = null;
+  function openModal(title, desc){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalMask.classList.add('show');
+    var firstInput = modalMask.querySelector('input, textarea');
+    if(firstInput) firstInput.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('加入五区圈', '留下你的联系方式，我们会推送五区门店更新与每月社区活动信息。');
+  });
+  var footerSubmit = document.getElementById('footerSubmit');
+  if(footerSubmit){
+    footerSubmit.addEventListener('click', function(){
+      openModal('投稿与反馈', '写下你在五区看到的好店、真实体验或希望我们核实的信息，编辑会在三个工作日内回复。');
+    });
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('提交成功，我们会尽快与你联系');
+    this.reset();
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"九九靖品五区",
+  "alternateName":"九九靖品五区品质生活社区",
+  "description":"九九靖品五区是立足城市第五片区的品质生活社区品牌与本地消费指南，提供本地好物、生活服务、社区活动与真实点评。",
+  "url":"https://www.jiujiujingpinwuqu.example/",
+  "areaServed":"城市第五片区",
+  "foundingDate":"2019",
+  "sameAs":["https://www.jiujiujingpinwuqu.example/journal"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九九靖品五区",
+  "url":"https://www.jiujiujingpinwuqu.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jiujiujingpinwuqu.example/#journal?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
